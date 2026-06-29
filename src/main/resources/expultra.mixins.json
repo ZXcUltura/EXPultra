@@ -1,0 +1,18 @@
+﻿{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.expultra.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinClientConnection",
+    "MixinMinecraft",
+    "MixinKeyboardInput",
+    "MixinLocalPlayer",
+    "MixinLivingEntityRenderer",
+    "ServerboundMovePlayerPacketAccessor",
+    "TimerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
